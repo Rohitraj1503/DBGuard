@@ -36,7 +36,7 @@ function Brand({ light = false }) {
   return <div className={`brand ${light ? 'brand-light' : ''}`}><Database size={23} strokeWidth={2.8}/><span>DB<span>Guard</span></span></div>
 }
 function Button({ children, variant = 'primary', onClick, icon: Icon, className = '' }) {
-  return <button className={`btn btn-${variant} ${className}`} onClick={onClick}>{Icon && <Icon size={16}/ >}{children}</button>
+  return <button className={`btn btn-${variant} ${className}`} onClick={onClick}>{Icon && <Icon size={16} />}{children}</button>
 }
 function Metric({ label, value, detail, icon: Icon, tone = 'green', trend }) {
   return <div className="metric-card">
